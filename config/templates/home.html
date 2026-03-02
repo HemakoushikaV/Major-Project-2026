@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Welcome to SmartCart{% endblock %}
+
+{% block content %}
+<div class="container text-center mt-5">
+    <div class="jumbotron">
+        <h1 class="display-4">Welcome to SmartCart!</h1>
+        <p class="lead">Your one-stop shop for all your needs.</p>
+        <hr class="my-4">
+        <p>Explore our wide range of products.</p>
+        <a class="btn btn-primary btn-lg" href="{% url 'product_list' %}" role="button">Continue Shopping</a>
+    </div>
+</div>
+{% endblock content %}
